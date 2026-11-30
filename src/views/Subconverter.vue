@@ -343,23 +343,45 @@ export default {
           "自动判断客户端": "auto",
         },
         shortTypes: {
+          "MyUrls.jekyll.fun": "https://MyUrls.jekyll.fun/short",
           "v1.mk": "https://v1.mk/short",
           "d1.mk": "https://d1.mk/short",
           "dlj.tf": "https://dlj.tf/short",
         },
         customBackend: {
+          "Jekyll-subconvert": "https://subapi.jekyll.fun",
+          "Jekyll-subconvert增强": "https://subapie.jekyll.fun",
           "CM提供-负载均衡后端": "https://subapi.cmliussss.net",
           "CM提供-应急备用后端": "https://subapi.fxxk.dedyn.io",
           "肥羊提供-增强型后端": "https://url.v1.mk",
           "肥羊提供-备用后端": "https://api.v1.mk",
         },
         backendOptions: [
+          { value: "https://subapi.jekyll.fun" },
+          { value: "https://subapie.jekyll.fun" },
           { value: "https://subapi.cmliussss.net" },
           { value: "https://subapi.fxxk.dedyn.io" },
           { value: "https://url.v1.mk" },
           { value: "https://api.v1.mk" },
         ],
         remoteConfig: [
+          {
+            label: "CM规则",
+            options: [
+              {
+                label: "CM_Online 默认版 识别港美地区(与Github同步)",
+                value: "https://raw.githubusercontent.com/jekyllw/temp/refs/heads/main/mini.ini"
+              },
+              {
+                label: "CM_Online_MultiCountry 识别港美地区 负载均衡(与Github同步)",
+                value: "https://raw.githubusercontent.com/jekyllw/temp/refs/heads/main/mini2.ini"
+              },
+              {
+                label: "Full_MultiMode识别多地区、负载均衡",
+                value: "https://raw.githubusercontent.com/jekyllw/temp/refs/heads/main/full.ini"
+              }
+            ]
+          },
           {
             label: "CM规则",
             options: [
