@@ -366,14 +366,14 @@ export default {
         ],
         remoteConfig: [
           {
-            label: "CM规则",
+            label: "Jekyll",
             options: [
               {
-                label: "CM_Online 默认版 识别港美地区(与Github同步)",
+                label: "Mini_MultiMode识别多地区、负载均衡",
                 value: "https://raw.githubusercontent.com/jekyllw/temp/refs/heads/main/mini.ini"
               },
               {
-                label: "CM_Online_MultiCountry 识别港美地区 负载均衡(与Github同步)",
+                label: "Mini_UrlTesy、负载均衡、故障转移)",
                 value: "https://raw.githubusercontent.com/jekyllw/temp/refs/heads/main/mini2.ini"
               },
               {
@@ -812,9 +812,9 @@ export default {
       form: {
         sourceSubUrl: "",
         clientType: "",
-        customBackend: this.getUrlParam() == "" ? "https://url.v1.mk" : this.getUrlParam(),
-        shortType: "https://v1.mk/short",
-        remoteConfig: "https://raw.githubusercontent.com/cmliu/ACL4SSR/main/Clash/config/ACL4SSR_Online.ini",
+        customBackend: this.getUrlParam() == "" ? "https://subapi.jekyll.fun" : this.getUrlParam(),
+        shortType: "https://myurls.jekyll.fun/short",
+        remoteConfig: "https://raw.githubusercontent.com/jekyllw/temp/refs/heads/main/mini.ini",
         excludeRemarks: "",
         includeRemarks: "",
         filename: "",
